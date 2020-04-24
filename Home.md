@@ -1,5 +1,5 @@
-## Welcome to the MoblieProjectG00365942 wiki!
-## Here you will find the **Project setup outline** & **User Guide**
+Welcome to the MoblieProjectG00365942 wiki!
+Here you will find the **Project setup outline** & **User Guide**
 
 # Project Setup
 + Create the project with the Cordova plugin via a command line on CMD.
