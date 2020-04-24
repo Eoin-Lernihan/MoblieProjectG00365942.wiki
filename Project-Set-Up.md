@@ -1,5 +1,5 @@
-# Project Setup
 ### MoblieProjectG00365942
+
 + Create the project with the Cordova plugin via a command line on CMD.
 + Opened the project up with visual studio.
 + Created two services:
@@ -8,7 +8,7 @@ NG Generate service
   -  **API** - json data from an external site.
 
 + Created GitHub
-#### Home Page
+### Home Page
 This Page demonstrates the following:
 | Function | Description |
 | ------ | ----------- |
