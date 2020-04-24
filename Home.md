@@ -1,6 +1,6 @@
 # MoblieProjectG00365942
 Moblie 2 project
-<a href="https://www.halowaypoint.com"><img src="HaloLogo.png" title="haloLogo"></a>
+<a href="https://www.halowaypoint.com"><img src="https://github.com/Eoin-Lernihan/MoblieProjectG00365942/HaloLogo.png" title="haloLogo"></a>
 
 # Tab 3
 > Master Chief
