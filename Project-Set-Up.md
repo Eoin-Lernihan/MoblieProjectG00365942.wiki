@@ -1,6 +1,5 @@
-# MoblieProjectG00365942
-
 # Project Setup
+### MoblieProjectG00365942
 + Create the project with the Cordova plugin via a command line on CMD.
 + Opened the project up with visual studio.
 + Created two services:
