@@ -20,16 +20,17 @@ This Page demonstrates the following:
 | **Navigation**| Consistent tool bar on each page – demonstrating seamless navigation between the 4 pages |
 | **Data Persistence**| Data entered (username) stored on local storage |
 
-#### Tab 1 – Admin 
+### Tab 1 – Admin 
 | Function | Description |
 | ------ | ----------- |
 | **JSON**| A http client to get JSON data from an external URL for the list users.                                        *External URL: https://jsonplaceholder.typicode.com/users?fbclid=IwAR2-8WaOb2x6qrI84CZ7HhOYvXG1Nlr8IKWDNVFq-_o2PNxvetjcS9zmYlA*|
-#### Tab 2 – Characters 
+
+### Tab 2 – Characters 
 | Function | Description |
 | ------ | ----------- |
 | **Hide/Show button**|To toggle between the text being visible and hidden|
 
-#### Tab 3 – Factions
+### Tab 3 – Factions
 | Function | Description |
 | ------ | ----------- |
 | ***NJ4**|he display list of data|
